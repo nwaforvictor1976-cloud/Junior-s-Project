@@ -1,0 +1,289 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* font-family:'Poppins', sans-serif; */
+}
+
+body{
+  color: #222;
+  line-height: 1.6;
+}
+
+
+header{
+  background-color: #f3e9dd;
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: flex-end;
+  padding: 20px;
+}
+header .logo{
+font-size: 24px;
+font-weight: 800;
+/* padding: 0 150px; */
+}
+
+header nav a{
+  margin:1px 14px ;
+  text-decoration: none;
+  color:#444;
+  
+}
+header nav a:hover{
+text-decoration: underline;
+
+}
+ 
+.contact-button{
+  background:#6a4df3;
+  border: none;
+  padding: 11px 27px;
+  border-radius: 27px;
+  color:#fff;
+  font-weight:600;
+  cursor: pointer;
+}
+.contact-button:hover{
+  background: #fff;
+  color: #6a4df3;
+  transition: 0.5s;
+}
+
+.hire-button{
+background: #6a4df3;
+border: none;
+padding: 15px 30px;
+border-radius: 28px;
+color:#fff;
+font-weight: 800;
+cursor: pointer;
+}
+
+.hire-button:hover{
+background:#fff;
+color: #6a4df3;
+transition: 0.5s;
+}
+ 
+.process-button{
+  background: #6a4df3;
+  border: none;
+  padding: 13px 28px;
+  border-radius: 25px;
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+.process-button:hover{
+background: #fff;
+color: #6a4df3;
+transition: 0.5s;
+}
+
+
+.intro{
+  background-color: #f3e9dd;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 7%;
+}
+.intro-text h1{
+font-size: 60px;
+font-weight:900;
+line-height: 1.25;
+}
+.intro-text span{
+  color:#6a4df3;
+
+}
+.intro-text p{
+  margin: 50px 0;
+  font-size: 17px;
+  opacity: 0.7;
+}
+
+/* .image1 img{
+width: 330px;
+} */
+
+.trusted{
+  text-align: center;
+  padding: 50px 0;
+  font-size: 22px;
+  letter-spacing: 0.5px;
+}
+
+.logos{
+width: 80px;
+margin: 20px 10%;
+opacity: 0.3;
+}
+
+.features{
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-evenly;
+  /* padding: 80px 15%; */
+  margin: 100px 60px;
+  align-items: center;
+}
+.text-features h2{
+  font-weight: 750;
+  font-size: 38px;
+  line-height: 1.5;
+}
+.text-features p{
+padding:10px 10px;
+line-height:30px;
+font-size: 17px;
+}
+
+.company-features{
+  background-color: #f5f4f0;
+  text-align: center;
+  padding: 80px 7%;
+}
+.company-features h2{
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 3.0;
+}
+
+.cards{
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  gap: 40px;
+}
+
+.card1{
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 300px;
+}
+
+.card2{
+  background: #6a4df3;
+  color: #fff;
+  padding: 30px;
+  border-radius: 10px; 
+  width: 300px;
+}
+
+.portfolios{
+display: flex;
+justify-content: space-evenly;
+}
+.portfolio1 h2{
+  padding: 20px;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+.portfolio1 p{
+ padding: 10px;
+ font-size: 20px; 
+ line-height: 1.6;
+}
+
+
+.impressive-portfolio h3{
+ display: flex;
+ justify-content: space-evenly;
+ align-items: center;
+ padding: 20px;
+ font-size: 25px;
+ font-weight: 600;
+}
+
+.impressive-portfolio p{
+ display: flex;
+ justify-content: space-evenly;
+ align-items: center;
+ padding: 20px;
+ font-size: 20px ; 
+}
+
+.images{
+  display:flex;
+flex-direction: row;
+justify-content: space-between;
+margin: 60px 10%;
+
+}
+
+.testimonials{
+  background: #f5f4f0;
+  padding: 40px;
+}
+
+.testimonials h3{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 40px;
+}
+.testimonials p{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.test-cards{
+   display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  gap: 100px;
+}
+
+.test-card1{
+background: #fff;
+padding: 40px;
+gap: 20px;
+  border-radius: 12px;
+  width: 300px;
+  line-height: 1.55;
+}
+.bottom{
+  background: #7854f7;
+}
+
+
+.bottom p{
+  color:#fff;
+ display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+ padding: 30px;
+}
+.bottom h3{
+  color: #fff;
+ display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 30px;
+  font-size: 35px;
+}
+
+.contact-us{
+  background:#fff;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 5px;
+  color:#222;
+  margin: 50px 46%;
+  font-weight: 200;
+  cursor: pointer;
+}
+.contact-us:hover{
+  color:#7854f7; 
+  transition: 0.5s;
+}
+
+ 
+
